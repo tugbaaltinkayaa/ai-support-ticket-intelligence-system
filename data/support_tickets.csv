@@ -1,0 +1,101 @@
+ticket_id,text,category,priority
+DEMO-BIL-001,My card was charged twice for order,Billing,High
+DEMO-BIL-002,I need a refund for my payment,Billing,Medium
+DEMO-BIL-003,The invoice has an incorrect amount,Billing,Medium
+DEMO-BIL-004,I cannot update my billing address,Billing,Low
+DEMO-BIL-005,Please explain this subscription charge,Billing,Low
+DEMO-BIL-006,Payment failed but money left my bank,Billing,High
+DEMO-BIL-007,Cancel the duplicate transaction immediately,Billing,High
+DEMO-BIL-008,I was billed after cancelling my plan,Billing,High
+DEMO-BIL-009,Where can I download my receipt,Billing,Low
+DEMO-BIL-010,My promo code was not applied at checkout,Billing,Medium
+DEMO-BIL-011,The tax on my invoice looks wrong,Billing,Medium
+DEMO-BIL-012,Please change the card on my account,Billing,Low
+DEMO-BIL-013,I have not received my refund yet,Billing,Medium
+DEMO-BIL-014,There is an unexpected renewal payment,Billing,High
+DEMO-BIL-015,Can I get a refund for the annual plan,Billing,Medium
+DEMO-BIL-016,My bank rejected the payment,Billing,Medium
+DEMO-BIL-017,The charge on my statement is unfamiliar,Billing,High
+DEMO-BIL-018,I need help understanding my invoice,Billing,Low
+DEMO-BIL-019,I was charged twice and need help urgently,Billing,High
+DEMO-BIL-020,Please send a corrected billing receipt,Billing,Low
+DEMO-TEC-001,The application crashes when I open settings,Technical,High
+DEMO-TEC-002,I cannot upload a file to the website,Technical,Medium
+DEMO-TEC-003,The dashboard is loading very slowly,Technical,Low
+DEMO-TEC-004,I get an error when saving changes,Technical,Medium
+DEMO-TEC-005,The mobile app freezes on the login screen,Technical,High
+DEMO-TEC-006,Search results are not appearing,Technical,Medium
+DEMO-TEC-007,The page shows a blank screen after update,Technical,High
+DEMO-TEC-008,Notifications are not working on my device,Technical,Low
+DEMO-TEC-009,The export button produces a corrupted file,Technical,Medium
+DEMO-TEC-010,I cannot connect the API integration,Technical,High
+DEMO-TEC-011,Images fail to load in the application,Technical,Low
+DEMO-TEC-012,The software keeps crashing today,Technical,High
+DEMO-TEC-013,I see a server error when opening reports,Technical,Medium
+DEMO-TEC-014,My browser session keeps timing out,Technical,Low
+DEMO-TEC-015,The latest update broke the settings page,Technical,High
+DEMO-TEC-016,Audio playback stops unexpectedly,Technical,Medium
+DEMO-TEC-017,The app will not install on my phone,Technical,Medium
+DEMO-TEC-018,I cannot sync data between devices,Technical,Medium
+DEMO-TEC-019,The website returns an error after checkout,Technical,High
+DEMO-TEC-020,Please help debug this technical issue,Technical,Low
+DEMO-ACC-001,I cannot log in to my account,Account,High
+DEMO-ACC-002,Please reset my password,Account,Medium
+DEMO-ACC-003,My account has been locked,Account,High
+DEMO-ACC-004,I need to change my email address,Account,Low
+DEMO-ACC-005,How can I enable two factor authentication,Account,Low
+DEMO-ACC-006,I did not receive the verification code,Account,Medium
+DEMO-ACC-007,Please delete my account and personal data,Account,Medium
+DEMO-ACC-008,Someone changed my account password,Account,High
+DEMO-ACC-009,I want to update my profile information,Account,Low
+DEMO-ACC-010,My sign in code is not arriving,Account,Medium
+DEMO-ACC-011,I cannot access my old account,Account,High
+DEMO-ACC-012,Please change the phone number on my profile,Account,Low
+DEMO-ACC-013,The password reset link has expired,Account,Medium
+DEMO-ACC-014,I suspect unauthorized account access,Account,High
+DEMO-ACC-015,How do I create a new user profile,Account,Low
+DEMO-ACC-016,My account verification is still pending,Account,Medium
+DEMO-ACC-017,I am unable to sign in after changing my email,Account,High
+DEMO-ACC-018,Please deactivate my user profile,Account,Low
+DEMO-ACC-019,My account was suspended unexpectedly,Account,High
+DEMO-ACC-020,I need help recovering account access,Account,Medium
+DEMO-SHI-001,My package has not arrived yet,Shipping,Medium
+DEMO-SHI-002,The tracking number is not updating,Shipping,Low
+DEMO-SHI-003,My order was delivered to the wrong address,Shipping,High
+DEMO-SHI-004,The parcel arrived damaged,Shipping,High
+DEMO-SHI-005,When will my order be shipped,Shipping,Low
+DEMO-SHI-006,I need to change the delivery address,Shipping,Medium
+DEMO-SHI-007,My shipment is delayed by several days,Shipping,Medium
+DEMO-SHI-008,The courier lost my package,Shipping,High
+DEMO-SHI-009,I received the wrong item in my delivery,Shipping,High
+DEMO-SHI-010,Please provide a tracking link for my order,Shipping,Low
+DEMO-SHI-011,The package is missing from my doorstep,Shipping,High
+DEMO-SHI-012,Can I reschedule my delivery date,Shipping,Low
+DEMO-SHI-013,My order has been stuck in transit,Shipping,Medium
+DEMO-SHI-014,Shipping costs were added incorrectly,Shipping,Medium
+DEMO-SHI-015,The delivery driver could not find my address,Shipping,Low
+DEMO-SHI-016,I want to cancel an order before shipping,Shipping,Medium
+DEMO-SHI-017,The box arrived open and items are missing,Shipping,High
+DEMO-SHI-018,Please confirm the estimated delivery date,Shipping,Low
+DEMO-SHI-019,My express shipment is very late,Shipping,High
+DEMO-SHI-020,The tracking page shows no information,Shipping,Low
+DEMO-OTH-001,I would like to share some general feedback,Other,Low
+DEMO-OTH-002,Where can I find your company policies,Other,Low
+DEMO-OTH-003,I have a question about your services,Other,Low
+DEMO-OTH-004,Please connect me with a support agent,Other,Medium
+DEMO-OTH-005,Do you offer discounts for students,Other,Low
+DEMO-OTH-006,I need information about your business hours,Other,Low
+DEMO-OTH-007,Could you explain how your service works,Other,Low
+DEMO-OTH-008,I want to speak to a manager,Other,Medium
+DEMO-OTH-009,Can you provide details about your plans,Other,Low
+DEMO-OTH-010,I have a suggestion for improving the product,Other,Low
+DEMO-OTH-011,Please tell me how to contact your office,Other,Low
+DEMO-OTH-012,I need help with something else,Other,Medium
+DEMO-OTH-013,Where can I read the terms of service,Other,Low
+DEMO-OTH-014,I would like to report a general concern,Other,Medium
+DEMO-OTH-015,Can someone call me back about my question,Other,Medium
+DEMO-OTH-016,Do you support customers in my region,Other,Low
+DEMO-OTH-017,I have a question not covered in the help center,Other,Low
+DEMO-OTH-018,Please send me more information,Other,Low
+DEMO-OTH-019,I am unhappy and want a supervisor to respond,Other,High
+DEMO-OTH-020,Thank you for the helpful support,Other,Low
